@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LCS Promoções — Ofertas do Mercado Livre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  :root{--blue:#0b66e4;--blue2:#0a55c2;--y:#ffd400;--red:#d8180f;--green:#1fbf45;--ink:#0d1b3d;--tg:#229ed9}
+  *{box-sizing:border-box;margin:0}
+  body{
+    font-family:Nunito,"Segoe UI",system-ui,sans-serif;color:#fff;min-height:100vh;overflow-x:hidden;
+    background-color:var(--blue);
+    background-image:
+      linear-gradient(rgba(255,255,255,.09) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(255,255,255,.09) 1px,transparent 1px),
+      radial-gradient(circle at 50% 0%,#2d86ff 0,var(--blue) 55%,var(--blue2) 100%);
+    background-size:34px 34px,34px 34px,100% 100%;background-attachment:fixed;
+  }
+  main{max-width:480px;margin:0 auto;padding:34px 20px 40px;text-align:center}
+  .logo{width:200px;height:200px;margin:-8px auto -22px;animation:pop .6s cubic-bezier(.2,1.6,.4,1) both}
+  .logo svg{width:100%;height:100%;display:block}
+  @keyframes pop{from{transform:scale(.5) rotate(-15deg);opacity:0}to{transform:none;opacity:1}}
+  h1{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02;font-size:44px;letter-spacing:.5px;margin-top:10px;text-shadow:0 3px 0 rgba(0,0,0,.18)}
+  h1 .y{color:var(--y)}
+  .sub{font-size:18px;line-height:1.4;font-weight:600;margin:12px auto 0;max-width:360px}
+  .tape{display:inline-block;position:relative;margin:20px 0 22px;background:#fff;color:var(--ink);padding:9px 18px;font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:19px;letter-spacing:.5px;transform:rotate(-2deg);box-shadow:0 4px 12px rgba(0,0,0,.25)}
+  .tape span{color:var(--red)}
+  .tape::before,.tape::after{content:"";position:absolute;width:44px;height:20px;background:rgba(222,196,150,.85);top:-8px}
+  .tape::before{left:-18px;transform:rotate(-35deg)} .tape::after{right:-18px;transform:rotate(35deg)}
+  .note{font-family:Caveat,cursive;font-size:25px;color:#cfe3ff;line-height:1;margin:-4px 0 8px;transform:rotate(-3deg)}
+  .note svg{display:block;margin:2px auto 0;width:46px;height:36px}
+  .cta{
+    display:flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;
+    font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.6px;font-size:21px;
+    border-radius:999px;padding:17px 20px;margin-bottom:14px;position:relative;transition:transform .12s ease,filter .12s ease;
+  }
+  .cta svg{width:26px;height:26px;flex:none}
+  .cta:hover{transform:translateY(-2px) scale(1.015);filter:brightness(1.06)}
+  .cta:active{transform:scale(.98)}
+  .cta.go{background:linear-gradient(#2fe05d,var(--green));color:#fff;box-shadow:0 0 0 4px rgba(46,224,93,.28),0 8px 22px rgba(0,0,0,.3);animation:pulse 2s ease-in-out infinite}
+  .cta.alt{background:#fff;color:var(--ink);box-shadow:0 8px 22px rgba(0,0,0,.25)}
+  @keyframes pulse{50%{box-shadow:0 0 0 9px rgba(46,224,93,.14),0 8px 22px rgba(0,0,0,.3)}}
+  .checks{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:14px 0 6px;font-size:14px;font-weight:800}
+  .checks i{font-style:normal;color:var(--y);margin-right:4px}
+  .pills{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:10px 0 6px}
+  .pills span{border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.12);border-radius:999px;padding:6px 14px;font-weight:800;font-size:13px}
+  h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:28px;letter-spacing:.5px;margin:30px 0 14px}
+  h2 .y{color:var(--y)}
+  .steps{display:grid;gap:12px;text-align:left}
+  .step{display:flex;gap:14px;align-items:center;background:#fff;color:var(--ink);border-radius:16px;padding:14px 16px;box-shadow:0 6px 0 rgba(0,0,0,.16);font-weight:700;line-height:1.3}
+  .step .n{flex:none;width:42px;height:42px;border-radius:12px;background:var(--y);display:grid;place-items:center;font-family:Anton,Impact,sans-serif;font-size:24px;transform:rotate(-5deg)}
+  footer{margin-top:28px;font-size:12px;line-height:1.55;font-weight:600;opacity:.82}
+  .hidden{display:none}
+  @media (max-width:380px){h1{font-size:38px}.cta{font-size:18px}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+
+<main>
+  <div class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Logo LCS Promoções"><defs>
+<linearGradient id="ltag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe45c"/><stop offset="1" stop-color="#ffc400"/></linearGradient>
+<filter id="lsh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#021a4d" flood-opacity=".4"/></filter>
+</defs><g transform="translate(256 215) rotate(-10) scale(.86) translate(-256 -250)" filter="url(#lsh)">
+<path d="M150 130h150a30 30 0 0 1 21 9l92 92a30 30 0 0 1 0 42l-92 92a30 30 0 0 1-21 9H150a40 40 0 0 1-40-40V170a40 40 0 0 1 40-40z" fill="url(#ltag)" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<circle cx="166" cy="190" r="17" fill="#0a55c2" stroke="#fff" stroke-width="6"/>
+<g fill="none" stroke="#0d1b3d" stroke-width="22" stroke-linecap="round"><circle cx="232" cy="218" r="23"/><circle cx="292" cy="288" r="23"/><path d="M312 198L212 308"/></g></g>
+<path d="M392 36L318 176h54l-30 100L452 130h-58l42-94z" fill="#e6281c" stroke="#fff" stroke-width="11" stroke-linejoin="round" transform="translate(-6 14)" filter="url(#lsh)"/>
+<g transform="translate(167.4 470)">
+<path d="M4.494140625 0.0V-101.40625H24.775390625V-17.28515625H45.6328125V0.0Z M85.017578125 0.921875Q74.0126953125 0.921875 67.30029296875 -5.9345703125Q60.587890625 -12.791015625 60.587890625 -25.12109375V-71.90625Q60.587890625 -86.65625 66.43603515625 -94.4921875Q72.2841796875 -102.328125 85.478515625 -102.328125Q92.6806640625 -102.328125 98.29833984375 -99.677734375Q103.916015625 -97.02734375 107.142578125 -91.75537109375Q110.369140625 -86.4833984375 110.369140625 -78.474609375V-60.958984375H90.203125V-75.939453125Q90.203125 -80.4912109375 89.05078125 -82.07568359375Q87.8984375 -83.66015625 85.478515625 -83.66015625Q82.6552734375 -83.66015625 81.67578125 -81.61474609375Q80.6962890625 -79.5693359375 80.6962890625 -76.169921875V-25.4091796875Q80.6962890625 -21.203125 81.93505859375 -19.474609375Q83.173828125 -17.74609375 85.478515625 -17.74609375Q88.0712890625 -17.74609375 89.13720703125 -19.8779296875Q90.203125 -22.009765625 90.203125 -25.4091796875V-43.673828125H110.599609375V-24.4873046875Q110.599609375 -11.1201171875 103.8583984375 -5.09912109375Q97.1171875 0.921875 85.017578125 0.921875Z M151.4248046875 0.921875Q137.5390625 0.921875 131.40283203125 -5.9921875Q125.2666015625 -12.90625 125.2666015625 -28.001953125V-37.912109375H145.3173828125V-25.236328125Q145.3173828125 -21.7216796875 146.38330078125 -19.73388671875Q147.44921875 -17.74609375 150.099609375 -17.74609375Q152.865234375 -17.74609375 153.93115234375 -19.359375Q154.9970703125 -20.97265625 154.9970703125 -24.66015625Q154.9970703125 -29.3271484375 154.0751953125 -32.46728515625Q153.1533203125 -35.607421875 150.87744140625 -38.45947265625Q148.6015625 -41.3115234375 144.568359375 -45.1142578125L135.46484375 -53.7568359375Q125.2666015625 -63.37890625 125.2666015625 -75.7666015625Q125.2666015625 -88.73046875 131.28759765625 -95.529296875Q137.30859375 -102.328125 148.716796875 -102.328125Q162.66015625 -102.328125 168.50830078125 -94.8955078125Q174.3564453125 -87.462890625 174.3564453125 -72.3095703125H153.7294921875V-79.28125Q153.7294921875 -81.35546875 152.54833984375 -82.5078125Q151.3671875 -83.66015625 149.3505859375 -83.66015625Q146.9306640625 -83.66015625 145.80712890625 -82.30615234375Q144.68359375 -80.9521484375 144.68359375 -78.8203125Q144.68359375 -76.6884765625 145.8359375 -74.2109375Q146.98828125 -71.7333984375 150.3876953125 -68.5068359375L162.083984375 -57.271484375Q165.5986328125 -53.9296875 168.537109375 -50.21337890625Q171.4755859375 -46.4970703125 173.26171875 -41.57080078125Q175.0478515625 -36.64453125 175.0478515625 -29.5576171875Q175.0478515625 -15.2685546875 169.77587890625 -7.17333984375Q164.50390625 0.921875 151.4248046875 0.921875Z" fill="none" stroke="#fff" stroke-width="30" stroke-linejoin="round"/>
+<path d="M4.494140625 0.0V-101.40625H24.775390625V-17.28515625H45.6328125V0.0Z M85.017578125 0.921875Q74.0126953125 0.921875 67.30029296875 -5.9345703125Q60.587890625 -12.791015625 60.587890625 -25.12109375V-71.90625Q60.587890625 -86.65625 66.43603515625 -94.4921875Q72.2841796875 -102.328125 85.478515625 -102.328125Q92.6806640625 -102.328125 98.29833984375 -99.677734375Q103.916015625 -97.02734375 107.142578125 -91.75537109375Q110.369140625 -86.4833984375 110.369140625 -78.474609375V-60.958984375H90.203125V-75.939453125Q90.203125 -80.4912109375 89.05078125 -82.07568359375Q87.8984375 -83.66015625 85.478515625 -83.66015625Q82.6552734375 -83.66015625 81.67578125 -81.61474609375Q80.6962890625 -79.5693359375 80.6962890625 -76.169921875V-25.4091796875Q80.6962890625 -21.203125 81.93505859375 -19.474609375Q83.173828125 -17.74609375 85.478515625 -17.74609375Q88.0712890625 -17.74609375 89.13720703125 -19.8779296875Q90.203125 -22.009765625 90.203125 -25.4091796875V-43.673828125H110.599609375V-24.4873046875Q110.599609375 -11.1201171875 103.8583984375 -5.09912109375Q97.1171875 0.921875 85.017578125 0.921875Z M151.4248046875 0.921875Q137.5390625 0.921875 131.40283203125 -5.9921875Q125.2666015625 -12.90625 125.2666015625 -28.001953125V-37.912109375H145.3173828125V-25.236328125Q145.3173828125 -21.7216796875 146.38330078125 -19.73388671875Q147.44921875 -17.74609375 150.099609375 -17.74609375Q152.865234375 -17.74609375 153.93115234375 -19.359375Q154.9970703125 -20.97265625 154.9970703125 -24.66015625Q154.9970703125 -29.3271484375 154.0751953125 -32.46728515625Q153.1533203125 -35.607421875 150.87744140625 -38.45947265625Q148.6015625 -41.3115234375 144.568359375 -45.1142578125L135.46484375 -53.7568359375Q125.2666015625 -63.37890625 125.2666015625 -75.7666015625Q125.2666015625 -88.73046875 131.28759765625 -95.529296875Q137.30859375 -102.328125 148.716796875 -102.328125Q162.66015625 -102.328125 168.50830078125 -94.8955078125Q174.3564453125 -87.462890625 174.3564453125 -72.3095703125H153.7294921875V-79.28125Q153.7294921875 -81.35546875 152.54833984375 -82.5078125Q151.3671875 -83.66015625 149.3505859375 -83.66015625Q146.9306640625 -83.66015625 145.80712890625 -82.30615234375Q144.68359375 -80.9521484375 144.68359375 -78.8203125Q144.68359375 -76.6884765625 145.8359375 -74.2109375Q146.98828125 -71.7333984375 150.3876953125 -68.5068359375L162.083984375 -57.271484375Q165.5986328125 -53.9296875 168.537109375 -50.21337890625Q171.4755859375 -46.4970703125 173.26171875 -41.57080078125Q175.0478515625 -36.64453125 175.0478515625 -29.5576171875Q175.0478515625 -15.2685546875 169.77587890625 -7.17333984375Q164.50390625 0.921875 151.4248046875 0.921875Z" fill="none" stroke="#0d1b3d" stroke-width="14" stroke-linejoin="round"/>
+<path d="M4.494140625 0.0V-101.40625H24.775390625V-17.28515625H45.6328125V0.0Z M85.017578125 0.921875Q74.0126953125 0.921875 67.30029296875 -5.9345703125Q60.587890625 -12.791015625 60.587890625 -25.12109375V-71.90625Q60.587890625 -86.65625 66.43603515625 -94.4921875Q72.2841796875 -102.328125 85.478515625 -102.328125Q92.6806640625 -102.328125 98.29833984375 -99.677734375Q103.916015625 -97.02734375 107.142578125 -91.75537109375Q110.369140625 -86.4833984375 110.369140625 -78.474609375V-60.958984375H90.203125V-75.939453125Q90.203125 -80.4912109375 89.05078125 -82.07568359375Q87.8984375 -83.66015625 85.478515625 -83.66015625Q82.6552734375 -83.66015625 81.67578125 -81.61474609375Q80.6962890625 -79.5693359375 80.6962890625 -76.169921875V-25.4091796875Q80.6962890625 -21.203125 81.93505859375 -19.474609375Q83.173828125 -17.74609375 85.478515625 -17.74609375Q88.0712890625 -17.74609375 89.13720703125 -19.8779296875Q90.203125 -22.009765625 90.203125 -25.4091796875V-43.673828125H110.599609375V-24.4873046875Q110.599609375 -11.1201171875 103.8583984375 -5.09912109375Q97.1171875 0.921875 85.017578125 0.921875Z M151.4248046875 0.921875Q137.5390625 0.921875 131.40283203125 -5.9921875Q125.2666015625 -12.90625 125.2666015625 -28.001953125V-37.912109375H145.3173828125V-25.236328125Q145.3173828125 -21.7216796875 146.38330078125 -19.73388671875Q147.44921875 -17.74609375 150.099609375 -17.74609375Q152.865234375 -17.74609375 153.93115234375 -19.359375Q154.9970703125 -20.97265625 154.9970703125 -24.66015625Q154.9970703125 -29.3271484375 154.0751953125 -32.46728515625Q153.1533203125 -35.607421875 150.87744140625 -38.45947265625Q148.6015625 -41.3115234375 144.568359375 -45.1142578125L135.46484375 -53.7568359375Q125.2666015625 -63.37890625 125.2666015625 -75.7666015625Q125.2666015625 -88.73046875 131.28759765625 -95.529296875Q137.30859375 -102.328125 148.716796875 -102.328125Q162.66015625 -102.328125 168.50830078125 -94.8955078125Q174.3564453125 -87.462890625 174.3564453125 -72.3095703125H153.7294921875V-79.28125Q153.7294921875 -81.35546875 152.54833984375 -82.5078125Q151.3671875 -83.66015625 149.3505859375 -83.66015625Q146.9306640625 -83.66015625 145.80712890625 -82.30615234375Q144.68359375 -80.9521484375 144.68359375 -78.8203125Q144.68359375 -76.6884765625 145.8359375 -74.2109375Q146.98828125 -71.7333984375 150.3876953125 -68.5068359375L162.083984375 -57.271484375Q165.5986328125 -53.9296875 168.537109375 -50.21337890625Q171.4755859375 -46.4970703125 173.26171875 -41.57080078125Q175.0478515625 -36.64453125 175.0478515625 -29.5576171875Q175.0478515625 -15.2685546875 169.77587890625 -7.17333984375Q164.50390625 0.921875 151.4248046875 0.921875Z" fill="#fff"/></g></svg></div>
+  <h1>O grupo de <span class="y">ofertas</span><br>do Mercado Livre</h1>
+  <p class="sub">Ofertas o ano todo! Achei o desconto, você economiza, direto no seu celular.</p>
+
+  <div class="tape"><span>100% gratuito</span> · clique e entre</div>
+
+  <div class="note">entre por aqui
+    <svg viewBox="0 0 46 36" fill="none" stroke="#cfe3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3c18 2 28 10 24 26"/><path d="M26 22l8 8 6-9"/></svg>
+  </div>
+
+  <a class="cta go" href="https://t.me/lcspromocoess" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="#fff"><path d="M9.8 15.6l-.4 4.2c.6 0 .9-.3 1.2-.6l2.9-2.7 6 4.4c1.1.6 1.9.3 2.2-1l3.9-18.3c.4-1.6-.6-2.3-1.7-1.9L1.2 9.5c-1.6.6-1.6 1.5-.3 1.9l5.9 1.8L20.5 5c.6-.4 1.2-.2.7.2L9.8 15.6z"/></svg>
+    Entrar no Telegram
+  </a>
+
+  <a id="wa" class="cta alt hidden" href="#" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#1fbf45" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.8A9 9 0 1 1 8 19.6L3 21z"/><path d="M9 9c0 3 3 6 6 6l1.5-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2L9 9z"/></svg>
+    Entrar no WhatsApp
+  </a>
+
+  <div class="checks">
+    <span><i>✓</i>Ofertas o ano todo</span><span><i>✓</i>Sem spam</span><span><i>✓</i>Entre e saia quando quiser</span>
+  </div>
+
+    <h2>O que tem <span class="y">por aqui</span></h2>
+  <div class="pills">
+    <span>💄 Beleza</span><span>👟 Moda e calçados</span><span>🏋️ Esportes</span><span>🏠 Casa</span>
+    <span>🎮 Games</span><span>🧸 Brinquedos</span><span>🛠️ Ferramentas</span><span>🚗 Acessórios</span>
+  </div>
+
+  <h2>É simples <span class="y">assim</span></h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div><b>Entre</b> no canal ou no grupo. É de graça.</div></div>
+    <div class="step"><div class="n">2</div><div><b>Ative o sininho</b> 🔔 para não perder oferta relâmpago.</div></div>
+    <div class="step"><div class="n">3</div><div><b>Toque na oferta</b> e compre direto no Mercado Livre.</div></div>
+  </div>
+
+  <footer>
+    Os links são de afiliado: se você comprar por eles, posso receber uma comissão, sem custo extra para você.
+    Preços e estoque podem mudar a qualquer momento.
+  </footer>
+</main>
+
+<script>
+  var WHATSAPP_LINK = "https://chat.whatsapp.com/HNavVO5KNq34JIRaJr9Gxc";
+  try{
+    if(WHATSAPP_LINK){var a=document.getElementById("wa");a.href=WHATSAPP_LINK;a.classList.remove("hidden");}
+  }catch(e){}
+</script>
+</body>
+</html>
